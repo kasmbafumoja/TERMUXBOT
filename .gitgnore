@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnement virtuel
+env/
+venv/
+ENV/
+.venv/
+
+# Fichiers de configuration
+*.env
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Fichiers générés par l'IDE
+.idea/
+.vscode/
+*.iml
+
+# Assets temporaires
+assets/tmp/
