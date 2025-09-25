@@ -1,0 +1,27 @@
+# Telegram bot
+python-telegram-bot==20.7
+
+# Requêtes HTTP
+requests
+
+# QR Code
+qrcode[pil]
+
+# Serveur web pour Render si nécessaire
+flask
+gunicorn
+
+# TTS / Synthèse vocale
+gTTS
+
+# Gestion des fichiers temporaires
+python-magic
+
+# Traduction
+googletrans==4.0.0-rc1
+
+# Images & manipulation
+Pillow
+
+# JSON / manipulation API
+simplejson
